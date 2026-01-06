@@ -21,7 +21,6 @@ bld/
 
 # Visual Studio cache/options
 .vs/
-.vscode/
 
 # Node.js
 node_modules/
@@ -36,8 +35,6 @@ dist-ssr/
 build/
 
 # Environment
-.env
-.env.local
 .env.production.local
 
 # Logs
@@ -52,3 +49,4 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+config.bat
